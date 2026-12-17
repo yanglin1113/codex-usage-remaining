@@ -1,0 +1,20 @@
+{
+  "name": "usage-remaining-package",
+  "interface": {
+    "displayName": "Usage Remaining Package"
+  },
+  "plugins": [
+    {
+      "name": "usage-remaining",
+      "source": {
+        "source": "local",
+        "path": "./plugins/usage-remaining"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

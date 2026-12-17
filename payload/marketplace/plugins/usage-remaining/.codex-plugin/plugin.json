@@ -1,0 +1,24 @@
+{
+  "name": "usage-remaining",
+  "version": "0.1.0+codex.20261209-bounded-io",
+  "description": "Shows Codex rate-limit remaining percentages near the top-right quarter of the screen on Windows.",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Usage Remaining",
+    "shortDescription": "Keep Codex usage remaining visible.",
+    "longDescription": "A Windows-only, click-through overlay that queries the current signed-in Codex account quota and shows remaining percentages and reset countdowns at 75% of the display work-area width containing Codex.",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "Query current account quota through Codex app-server",
+      "Display a Windows overlay"
+    ],
+    "defaultPrompt": [
+      "Show my Codex usage remaining.",
+      "Restart the usage overlay."
+    ]
+  }
+}

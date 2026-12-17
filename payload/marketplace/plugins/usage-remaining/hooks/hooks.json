@@ -1,0 +1,19 @@
+{
+  "description": "Check and start the Usage Remaining overlay with each Codex session.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "exit 0",
+            "commandWindows": "wscript.exe //B //Nologo \"%PLUGIN_ROOT%\\scripts\\start-overlay-task.vbs\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
+
